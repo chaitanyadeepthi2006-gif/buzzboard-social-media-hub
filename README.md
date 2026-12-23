@@ -39,3 +39,4 @@ A Salesforce-powered application designed to streamline social media campaign pl
 ## Author
 
 **Puttha Chaitanya Deepthi** — [GitHub](https://github.com/chaitanyadeepthi2006-gif)
+| Siddavatam Gayathri* | Team Member | [@siddavatamgayathri81](https://github.com/siddavatamgayathri81) |
