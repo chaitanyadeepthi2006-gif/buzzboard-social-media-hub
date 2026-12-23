@@ -1,6 +1,6 @@
 # BuzzBoard – Social Media Campaign Planner & Approval Hub
 
-A Salesforce-powered application designed to simplify social media campaign planning, content approval, and performance tracking.
+A Salesforce-powered application designed to streamline social media campaign planning, content approvals, process automation, and performance tracking.
 
 ## Features
 
@@ -16,21 +16,19 @@ A Salesforce-powered application designed to simplify social media campaign plan
 - Salesforce Platform
 - Salesforce Lightning Experience
 - Lightning Web Components (LWC)
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS, JavaScript
 
 ## Repository Structure
 
-- Final Demo Video
-- Lightning App & LWC
-- Object & Field Configuration
-- Process Automation Artifacts
-- Reports & Dashboards
-- Security Model Setup
+| Folder | Contents |
+| --- | --- |
+| [Final Demo Video](./Final%20Demo%20Video) | Walkthrough demo of the BuzzBoard application |
+| [Lightning App & LWC](./Lightning%20App%20%26%20LWC) | Lightning app configuration and custom LWC components |
+| [Object & Field Configuration](./Object%20%26%20Field%20Configuration) | Custom objects, fields, and data model setup |
+| [Process Automation artifacts](./Process%20Automation%20artifacts) | Flows, approval processes, and automation rules |
+| [Reports & Dashboards](./Reports%20%26%20Dashboards) | Campaign analytics, reports, and dashboards |
+| [Security Model Setup](./Security%20Model%20Setup) | Roles, profiles, permission sets, and sharing rules |
 
 ## Author
 
-**Puttha Chaitanya Deepthi**
-
-GitHub: https://github.com/chaitanyadeepthi2006-gif
+**Puttha Chaitanya Deepthi** — [GitHub](https://github.com/chaitanyadeepthi2006-gif)
