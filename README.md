@@ -29,6 +29,13 @@ A Salesforce-powered application designed to streamline social media campaign pl
 | [Reports & Dashboards](./Reports%20%26%20Dashboards) | Campaign analytics, reports, and dashboards |
 | [Security Model Setup](./Security%20Model%20Setup) | Roles, profiles, permission sets, and sharing rules |
 
+## Team
+
+| Member | Role | GitHub |
+| --- | --- | --- |
+| **Puttha Chaitanya Deepthi** | Team Lead | [@chaitanyadeepthi2006-gif](https://github.com/chaitanyadeepthi2006-gif) |
+
+
 ## Author
 
 **Puttha Chaitanya Deepthi** — [GitHub](https://github.com/chaitanyadeepthi2006-gif)
