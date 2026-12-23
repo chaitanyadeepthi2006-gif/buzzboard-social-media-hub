@@ -34,9 +34,9 @@ A Salesforce-powered application designed to streamline social media campaign pl
 | Member | Role | GitHub |
 | --- | --- | --- |
 | **Puttha Chaitanya Deepthi** | Team Lead | [@chaitanyadeepthi2006-gif](https://github.com/chaitanyadeepthi2006-gif) |
+| *Siddavatam Gayathri* | Team Member | [@siddavatamgayathri81](https://github.com/siddavatamgayathri81) |
 
 
 ## Author
 
 **Puttha Chaitanya Deepthi** — [GitHub](https://github.com/chaitanyadeepthi2006-gif)
-| Siddavatam Gayathri* | Team Member | [@siddavatamgayathri81](https://github.com/siddavatamgayathri81) |
